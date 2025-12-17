@@ -1,0 +1,294 @@
+*{
+    padding:0;
+    margin:0;
+    font-family: Assistant, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+header{
+    height:80px;
+    width:100%;
+    display:flex;
+    background-color: #fff;
+    justify-content: space-between;
+    align-items:center;
+    box-shadow: 0 4px 6px rgba(136, 132, 132, 0.2);
+    position:fixed;
+    z-index: 2;
+}
+
+.logo_container{
+    margin-left:2%;
+}
+
+.logo{
+    height:45px;
+}
+
+.extra{
+    margin-right: 2%;
+}
+
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    width:525px;
+    align-items: center;
+}
+
+.navbar a{
+    font-size: 14px;
+    letter-spacing: .3px;
+    color: #282c3f;
+    font-weight: 700;
+    text-decoration: none;
+    padding:28px 7px;
+    border-bottom:4px solid white
+}
+
+#men:hover{
+    border-bottom:4px solid rgb(248, 113, 113);
+}
+
+#women:hover{
+    border-bottom:4px solid rgb(245, 35, 192);
+}
+
+#kids:hover{
+    border-bottom:4px solid rgb(245, 35, 192);
+}
+
+#home:hover{
+    border-bottom:4px solid rgb(236, 236, 18);
+}
+
+#beauty:hover{
+    border-bottom:4px solid aqua;
+}
+
+#genz:hover{
+    border-bottom:4px solid aqua;
+}
+
+#studio:hover{
+    border-bottom:4px solid rgb(248, 113, 113);
+}
+
+.navbar a sup{
+    color:#ff3f6c;
+    font-size: 10px;;
+}
+
+.search{
+    height:40px;
+    width: 400px;
+    display:flex;
+    align-items: center;
+}
+
+.search_icon{
+    box-sizing: content-box;
+    height:20px;
+    padding:10px;
+    background-color: #f5f5f6;
+    color: #282c3f;
+    border-radius: 4px 0 0 4px;
+}
+
+.search_input{
+    color: #696e79;
+    background-color: #f5f5f6;
+    flex-grow: 1;
+    height:40px;
+    border:none;
+    border-radius:0 4px 4px 0;
+}
+
+.extra{
+    display:flex;
+    width: 200px;
+    justify-content: space-around;
+}
+
+.extra_container{
+    display:flex;
+    flex-direction:column;
+    align-items: center;
+    padding:18px 7px;
+    border-bottom:4px solid white
+
+}
+
+.extra_text{
+    font-size:12px;
+    color: #000;
+    font-weight: 700;
+}
+
+#profile:hover{
+    border-bottom:4px solid rgb(248, 113, 113);
+}
+
+.top_img{
+    width:90%;
+    margin-left: 5%;
+    margin-right:5%;
+    margin-top:7%;
+}
+
+.first_img_part{
+    width:50%;
+}
+
+.second_img_part{
+    width:50%;
+}
+
+.img_part{
+    display:flex;
+    margin:0px 3%;
+}
+
+.adv_part{
+    display:flex;
+    margin:0px 3%;
+}
+
+#fir_power{
+    width:33.333333333%;
+}
+
+#sec_power{
+    width:33.333333333%;
+}
+
+#thir_power{
+    width:33.333333333%;
+}
+
+#bank_ads{
+    width:94%;
+    margin:0px 3%;
+}
+
+#saver_tag{
+    width:90%;
+    margin-left:6%;
+}
+
+.item_container{
+    margin-top:2%;
+    margin-left:3%;
+    margin-right:3%;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.product{
+    width: 200px;          
+    height: 250px;
+}
+
+.price_crash{
+    width:94%;
+    margin:0px 3%;
+    margin-top:1%;
+}
+
+.item_container2{
+    margin-top:2%;
+    margin-left:3%;
+    margin-right:3%;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.product2{
+    width: 240px;          
+    height: 300px;
+}
+
+.end_pro{
+    margin-top:2%;
+    margin-left:5%;
+    margin-right:5%;
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.product3{
+    width:200px;
+    height:280px;
+}
+
+footer{
+    background: #FAFBFC;
+    margin-top:4%
+}
+
+.footer_container{
+    padding:0px 4%;
+    display:flex;
+    justify-content: space-evenly;
+}
+
+.footer_col{
+    display:flex;
+    flex-direction: column;
+}
+
+.footer_col a{
+    color: #696b79;
+    font-size: 15px;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+
+.footer_col p{
+    color: #696b79;
+    font-size: 15px;
+    text-decoration: none;
+    padding-bottom: 5px;
+}
+.footer_col h3{
+    margin:22px 0px;
+    color: #282c3f;
+    font-weight: 700;
+    font-size: 12px;
+}
+
+#google_play{
+    width:139px;
+    height:42px;
+    display:inline;
+}
+
+#app_store{
+    width:122px;
+    height:42px;
+}
+
+#store_logo{
+    display:flex;
+    gap:10px;
+}
+
+#m_logos{
+    width: 20px;
+    height: 20px;
+}
+
+.trust_logo{
+    width:40px;
+    height:42px;
+}
+
+.trust_container{
+    display:flex;
+    align-items: center;
+    gap:10px;
+    margin-top:30px;
+}
